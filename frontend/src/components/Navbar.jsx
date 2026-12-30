@@ -19,6 +19,7 @@ export default function Navbar() {
           <Link to="/applications" style={styles.link}>Applications</Link>
           <Link to="/interviews" style={styles.link}>Interviews</Link>
           <Link to="/followups" style={styles.link}>Follow-ups</Link>
+          <Link to="/chat" style={styles.link}>🤖 AI Chat</Link>
           <span style={styles.name}>👤 {user.name}</span>
           <button onClick={handleLogout} style={styles.btn}>Logout</button>
         </div>

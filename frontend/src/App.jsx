@@ -11,6 +11,7 @@ import AddApplicationPage from './pages/AddApplicationPage';
 import EditApplicationPage from './pages/EditApplicationPage';
 import InterviewsPage from './pages/InterviewsPage';
 import FollowUpsPage from './pages/FollowUpsPage';
+import ChatPage from './pages/ChatPage';
 
 export default function App() {
   return (
@@ -28,6 +29,7 @@ export default function App() {
           <Route path="/applications/edit/:id" element={<PrivateRoute><EditApplicationPage /></PrivateRoute>} />
           <Route path="/interviews" element={<PrivateRoute><InterviewsPage /></PrivateRoute>} />
           <Route path="/followups" element={<PrivateRoute><FollowUpsPage /></PrivateRoute>} />
+          <Route path="/chat" element={<PrivateRoute><ChatPage /></PrivateRoute>} />
         </Routes>
       </BrowserRouter>
     </AuthProvider>
